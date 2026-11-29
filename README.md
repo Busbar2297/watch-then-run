@@ -11,7 +11,7 @@ Watch Then Run is a bilingual series by **Mahmoud Magdy**. Each episode pairs a 
 | Episode | Watch | Run | Level |
 | --- | --- | --- | --- |
 | 01 · Kubernetes & Podman | [Docker vs. Podman](https://www.youtube.com/watch?v=hbJu300F_u0) | [English](episodes/01-kubernetes-podman/README.md) · [العربية](episodes/01-kubernetes-podman/README.ar.md) | Beginner · about 25 min after setup |
-| 02 · Kubernetes Stateful HA | [Stateful HA video](https://www.youtube.com/watch?v=wIGgnuDW5Cs) | [English](episodes/02-kubernetes-stateful-ha/README.md) · [العربية](episodes/02-kubernetes-stateful-ha/README.ar.md) | Beginner · 20–30 min after setup |
+| 02 · Kubernetes Stateful HA | [Stateful HA video](https://www.youtube.com/watch?v=wIGgnuDW5Cs) | [English](episodes/02-kubernetes-stateful-ha/README.md) · [العربية](episodes/02-kubernetes-stateful-ha/README.ar.md) | Beginner · 45–60 min after setup |
 
 ## Start here
 
