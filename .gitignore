@@ -1,0 +1,9 @@
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+.env
+.env.*
+.DS_Store
+Thumbs.db
